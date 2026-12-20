@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/SliceGen1/',
     plugins: [
       react(),
       tailwindcss(),
