@@ -1,0 +1,6 @@
+{
+  "name": "Soạn Giáo Án Nhanh",
+  "description": "Ứng dụng tạo Kế hoạch bài dạy chuẩn Công văn 5512 với kiểm tra nguồn kiến thức, lưu trữ thư mục kiểu Drive tự đánh số phiên bản và sổ ghi lỗi nhanh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
